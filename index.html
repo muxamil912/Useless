@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Permission Required</title>
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #f4f4f9;
+            text-align: center;
+        }
+
+        .container {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            max-width: 400px;
+            width: 90%;
+        }
+
+        .message {
+            font-size: 1.5em;
+            color: #dc3545; /* Red for emphasis on permission */
+            margin-bottom: 25px;
+            font-weight: bold;
+        }
+
+        .owner-info {
+            margin-top: 20px;
+            font-size: 1.1em;
+            color: #333;
+        }
+
+        hr {
+            border: 0;
+            height: 1px;
+            background: #eee;
+            margin: 20px 0;
+        }
+
+        /* STYLES FOR THE FACEBOOK BUTTON LINK */
+        .facebook-button {
+            display: inline-flex; /* Allows icon and text to align */
+            align-items: center;
+            padding: 10px 20px;
+            background-color: #1877f2; /* Official Facebook Blue */
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 1em;
+            transition: background-color 0.3s;
+            margin-top: 15px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+        }
+
+        .facebook-button:hover {
+            background-color: #145dbf; /* Slightly darker blue on hover */
+        }
+
+        .facebook-icon {
+            /* Using a common Unicode character that resembles an icon, or just the word "FB" */
+            margin-right: 8px;
+            font-size: 1.2em;
+        }
+
+        /* Fallback for the icon if the user's font doesn't support the symbol */
+        .facebook-button::before {
+            content: "f"; /* Simple letter 'f' or a more common character */
+            font-family: Arial, sans-serif; /* Ensure it renders */
+            margin-right: 8px;
+            font-size: 1.2em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <p class="message">
+            You need to take permission from the owner to open this link
+        </p>
+
+        <hr>
+
+        <div class="owner-info">
+            <p>Owner: <strong>Allu Allun</strong></p>
+            
+            <a 
+                href="https://www.facebook.com/share/19uDtqDjYh/" 
+                target="_blank" 
+                class="facebook-button"
+            >
+                <span class="facebook-icon"></span> Contact Owner on Facebook
+            </a>
+        </div>
+    </div>
+</body>
+</html>
